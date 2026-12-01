@@ -4,16 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="847e5849-c414-479d-9d86-6bb855e8768f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/junit_jupiter.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Klase/ArtikalTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Klase/MesoTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Klase/PovrceTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Klase/ProdavacTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Klase/VoceTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../zad4/zad4.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/untitled.iml" beforeDir="false" afterPath="$PROJECT_DIR$/untitled.iml" afterDir="false" />
+    <list default="true" id="8d69365e-ee5f-4ed5-97a4-1c64020e7cbb" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,36 +32,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "Downloaded.Files.Path.Enabled": "false",
-    "JUnit.MesoTest.dajBrojKalorija.executor": "Run",
-    "JUnit.MesoTest.getVrsta.executor": "Run",
-    "JUnit.MesoTest.zdravlje.executor": "Run",
-    "JUnit.PovrceTest.getLatinskiNaziv.executor": "Run",
-    "JUnit.PovrceTest.zdravlje.executor": "Run",
-    "JUnit.ProdavacTest.getIdLicence.executor": "Run",
-    "JUnit.ProdavacTest.getImeIPrezime.executor": "Run",
-    "JUnit.ProdavacTest.zdravlje.executor": "Run",
-    "JUnit.VoceTest.getLatinskiNaziv.executor": "Run",
-    "JUnit.VoceTest.zdravlje.executor": "Run",
-    "Repository.Attach.Annotations": "false",
-    "Repository.Attach.JavaDocs": "false",
-    "Repository.Attach.Sources": "false",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "git-widget-placeholder": "LV03",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Student/Documents/Gitkloniran/RPR-Ahmed-Ibisevic/LV3",
-    "onboarding.tips.debug.path": "C:/Users/Student/Documents/Gitkloniran/RPR-Ahmed-Ibisevic/untitled/src/Main.java",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.MesoTest.dajBrojKalorija.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MesoTest.getVrsta.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MesoTest.zdravlje.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PovrceTest.getLatinskiNaziv.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PovrceTest.zdravlje.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProdavacTest.getIdLicence.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProdavacTest.getImeIPrezime.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProdavacTest.zdravlje.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.VoceTest.getLatinskiNaziv.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.VoceTest.zdravlje.executor&quot;: &quot;Run&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;LV03&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Student/Documents/Gitkloniran/RPR-Ahmed-Ibisevic/LV3&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Student/Documents/Gitkloniran/RPR-Ahmed-Ibisevic/untitled/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
@@ -171,12 +164,15 @@
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="847e5849-c414-479d-9d86-6bb855e8768f" name="Changes" comment="" />
+      <changelist id="8d69365e-ee5f-4ed5-97a4-1c64020e7cbb" name="Changes" comment="" />
       <created>1793704936916</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1793704936916</updated>
     </task>
     <servers />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ArtikalTest_java$All_in_untitled.ic" NAME="All in untitled Coverage Results" MODIFIED="1794313009392" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
   </component>
 </project>
