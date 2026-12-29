@@ -1,0 +1,3 @@
+Razvoj programskih rjesenja,6.0
+Matematika 1,7.5
+Objektno orijentisana analiza i dizajn,5.0
